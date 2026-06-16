@@ -1,0 +1,10 @@
+first python code 
+
+software store fetch process the data 
+we can use online gbd compiler for python 
+
+System.out.println('A');  // Character
+System.out.println("A");  // String
+Single quotes are for a character, double quotes are for a string. in java c and c++ but in python both are strings
+
+ 'I' am ishaan sharma ' problem here of single quote

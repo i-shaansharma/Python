@@ -1,0 +1,29 @@
+python is a high level general purpose language ( calculator , website , many domains ) 
+
+1 object oriented 
+class , object , encapsulation , inheritance , polymorphism , abstraction
+adv code reusable maintenance easier better security and large project suitable
+
+2 function oriented 
+pure functions , immutable data , higher order functions, no side effect 
+
+3 structured oriented 
+sequence , selection , iteration 
+
+4 procedure oriented
+step by which a procedure to be performed as one two three four 
+
+
+
+1991 released old language 
+other language works close to the machine so called low level language on the other hand python works on high level
+
+we rather than using 0 and 1 use assembly language mov a, 5 mov b , 10 add a,b this is assembly language
+
+python used for web dev djnago flask tornado pyramid
+gui dev tkinter pyqt
+scientific scipy pandas I python
+software dev trac buildbot
+system admin ansibe openstack 
+
+most library built by python huge community 

@@ -1,0 +1,21 @@
+lecture 3 2026 
+
+download stable version 3.14
+python --version in command prompt 
+
+
+cant write python code directly on command prompt 
+
+write python on cmd we get a pop up >>>
+write short or one line code in command prompt
+but we can write long para in notepad we can easily debug and find errors there 
+
+type exit()
+clear
+
+cd change directory
+ls list directory
+
+cd.. go back 
+cd filename change directory to file name 
+ls list all the directory
